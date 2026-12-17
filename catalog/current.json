@@ -1,23 +1,23 @@
 {
- "content_hash": "aaee37490a57578e",
+ "content_hash": "34da9047a1c43183",
  "files": {
   "calendar": {
-   "bytes": 5469,
-   "path": "c/41872457b148d2ed/calendar.json",
-   "sha256": "7397cb487c566e43ca77fcdde26921cbbd43236bf276a74766a96eb6116688cd"
+   "bytes": 5407,
+   "path": "c/b7194050e5606d47/calendar.json",
+   "sha256": "804a4e897a5ed9b5c125e874977110f6e7617f857cbdb16549c3e47b2cf6563e"
   },
   "manifest": {
    "bytes": 1552,
-   "path": "c/41872457b148d2ed/manifest.json",
-   "sha256": "f7e5cf49566889efb409a74cee67b3f7c4676a15dedbd02cad51b2eeb20bf310"
+   "path": "c/b7194050e5606d47/manifest.json",
+   "sha256": "a48117fff5c727a72593cb0e5f8de41e4b9e7645453a01505912e53676e54dfc"
   },
   "trailers": {
    "bytes": 77,
-   "path": "c/41872457b148d2ed/trailers.json",
-   "sha256": "ca317f5bfde02b9d4404558f2200f0f753d641cf556d7ad51da201c3a56e44f1"
+   "path": "c/b7194050e5606d47/trailers.json",
+   "sha256": "0040fe757c16fbf62ca98886ed364f1403d8bc120e40faa158befda12cda840c"
   }
  },
- "generated_at": "2026-12-16T16:03:30+00:00",
+ "generated_at": "2026-12-17T11:44:49+00:00",
  "schema": 1,
- "version": "41872457b148d2ed"
+ "version": "b7194050e5606d47"
 }
