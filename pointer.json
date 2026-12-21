@@ -1,9 +1,9 @@
 {
  "versione": 2,
- "generato": "2026-12-14T20:00:36Z",
- "sha256": "e68794cf169e2c123a2f2afd91bbb919d650856ddf1ca15767151d1f030472ca",
- "file": "tmdb_titoli.e68794cf.json",
+ "generato": "2026-12-21T11:12:13Z",
+ "sha256": "a45762cabd84f71b1216c4070f9634c9d92ced30db83c1c241d1cb5dd336feb3",
+ "file": "tmdb_titoli.a45762ca.json",
  "n": 136,
- "pubblicato": "2026-12-14T20:01:08Z",
- "precedente": "tmdb_titoli.38332133.json"
+ "pubblicato": "2026-12-21T11:12:37Z",
+ "precedente": "tmdb_titoli.e68794cf.json"
 }
