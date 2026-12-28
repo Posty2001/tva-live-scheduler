@@ -1,6 +1,13 @@
 {
  "versioni": [
   {
+   "generato": "2026-12-28T12:26:52Z",
+   "sha256": "1126f896aacd0a8ba9a885e61a328556192051c0e5c12f15c109ab6f4eb49e97",
+   "file": "tmdb_titoli.1126f896.json",
+   "n": 136,
+   "pubblicato": "2026-12-28T12:27:26Z"
+  },
+  {
    "generato": "2026-12-21T11:12:13Z",
    "sha256": "a45762cabd84f71b1216c4070f9634c9d92ced30db83c1c241d1cb5dd336feb3",
    "file": "tmdb_titoli.a45762ca.json",
