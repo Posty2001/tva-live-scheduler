@@ -1,0 +1,288 @@
+{
+ "generated_at": "2027-01-01T13:45:18+00:00",
+ "items": [
+  {
+   "category": "animazione",
+   "confidence": "provisional",
+   "date": "2027-01-11",
+   "dateBasis": "GLOBAL",
+   "dateIT": null,
+   "dateTMDB": "2027-01-11",
+   "firstSeen": "2026-11-21",
+   "history": [
+    {
+     "at": "2026-12-12",
+     "from": "2027-01-13",
+     "to": "2027-01-11"
+    }
+   ],
+   "key": "tmdb:tv:138503:S02",
+   "kind": "season",
+   "missing": [],
+   "officialDates": [],
+   "poster": "/rAgl03cfcLgPSzeozownXAdhDkw.jpg",
+   "precision": "day",
+   "reason": "Data da TMDB, non confermata da una fonte ufficiale. Serie in corso",
+   "signals": [
+    "timeline"
+   ],
+   "sources": [
+    {
+     "name": "TMDB",
+     "official": false,
+     "url": "https://www.themoviedb.org/tv/138503"
+    }
+   ],
+   "state": "upcoming",
+   "timelineId": "134",
+   "title": "Il vostro amichevole Spider-Man di quartiere - Stagione 2",
+   "tmdb": {
+    "id": 138503,
+    "season": 2,
+    "type": "tv"
+   },
+   "updatedAt": "2026-12-12",
+   "warnings": [],
+   "window": null
+  },
+  {
+   "category": "film",
+   "confidence": "provisional",
+   "date": "2027-02-13",
+   "dateBasis": "TMDB",
+   "dateIT": null,
+   "dateTMDB": "2027-02-13",
+   "firstSeen": "2027-01-01",
+   "history": [],
+   "key": "tmdb:movie:1893495",
+   "kind": "movie",
+   "missing": [
+    "dateIT"
+   ],
+   "officialDates": [],
+   "poster": "/sIN83LNvRYSV1TCO7RqhryNxbtk.jpg",
+   "precision": "day",
+   "reason": "Data da TMDB, non confermata da una fonte ufficiale. In produzione",
+   "signals": [
+    "company"
+   ],
+   "sources": [
+    {
+     "name": "TMDB",
+     "official": false,
+     "url": "https://www.themoviedb.org/movie/1893495"
+    }
+   ],
+   "state": "upcoming",
+   "timelineId": null,
+   "title": "The vigilante",
+   "tmdb": {
+    "id": 1893495,
+    "type": "movie"
+   },
+   "updatedAt": "2027-01-01",
+   "warnings": [],
+   "window": null
+  },
+  {
+   "category": "film",
+   "confidence": "provisional",
+   "date": "2027-12-15",
+   "dateBasis": "TMDB",
+   "dateIT": null,
+   "dateTMDB": "2027-12-15",
+   "firstSeen": "2026-11-21",
+   "history": [],
+   "key": "tmdb:movie:1003598",
+   "kind": "movie",
+   "missing": [
+    "dateIT"
+   ],
+   "officialDates": [],
+   "poster": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+   "precision": "day",
+   "reason": "Data da TMDB, non confermata da una fonte ufficiale. In produzione",
+   "signals": [
+    "company",
+    "keyword"
+   ],
+   "sources": [
+    {
+     "name": "TMDB",
+     "official": false,
+     "url": "https://www.themoviedb.org/movie/1003598"
+    }
+   ],
+   "state": "upcoming",
+   "timelineId": "139",
+   "title": "Avengers: Secret Wars",
+   "tmdb": {
+    "id": 1003598,
+    "type": "movie"
+   },
+   "updatedAt": "2026-11-21",
+   "warnings": [],
+   "window": null
+  },
+  {
+   "category": "film",
+   "confidence": "provisional",
+   "date": "2027-12-24",
+   "dateBasis": "TMDB",
+   "dateIT": null,
+   "dateTMDB": "2027-12-24",
+   "firstSeen": "2026-12-31",
+   "history": [],
+   "key": "tmdb:movie:1893967",
+   "kind": "movie",
+   "missing": [
+    "dateIT"
+   ],
+   "officialDates": [],
+   "poster": "/ee4wst4jkOVUeunH9Gm6yHD2jIU.jpg",
+   "precision": "day",
+   "reason": "Data da TMDB, non confermata da una fonte ufficiale. Progetto pianificato",
+   "signals": [
+    "company"
+   ],
+   "sources": [
+    {
+     "name": "TMDB",
+     "official": false,
+     "url": "https://www.themoviedb.org/movie/1893967"
+    }
+   ],
+   "state": "upcoming",
+   "timelineId": null,
+   "title": "Avengers:Dark tomorrow(roblox)",
+   "tmdb": {
+    "id": 1893967,
+    "type": "movie"
+   },
+   "updatedAt": "2026-12-31",
+   "warnings": [],
+   "window": null
+  },
+  {
+   "category": "film",
+   "confidence": "provisional",
+   "date": "2028-05-04",
+   "dateBasis": "TMDB",
+   "dateIT": null,
+   "dateTMDB": "2028-05-04",
+   "firstSeen": "2026-11-21",
+   "history": [],
+   "key": "tmdb:movie:1293690",
+   "kind": "movie",
+   "missing": [
+    "dateIT"
+   ],
+   "officialDates": [],
+   "poster": "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
+   "precision": "day",
+   "reason": "Data da TMDB, non confermata da una fonte ufficiale. Progetto pianificato",
+   "signals": [
+    "company",
+    "keyword"
+   ],
+   "sources": [
+    {
+     "name": "TMDB",
+     "official": false,
+     "url": "https://www.themoviedb.org/movie/1293690"
+    }
+   ],
+   "state": "upcoming",
+   "timelineId": null,
+   "title": "Untitled X-Men Film",
+   "tmdb": {
+    "id": 1293690,
+    "type": "movie"
+   },
+   "updatedAt": "2026-11-21",
+   "warnings": [],
+   "window": null
+  },
+  {
+   "category": "film",
+   "confidence": "provisional",
+   "date": "2028-07-27",
+   "dateBasis": "TMDB",
+   "dateIT": null,
+   "dateTMDB": "2028-07-27",
+   "firstSeen": "2026-11-21",
+   "history": [],
+   "key": "tmdb:movie:1738010",
+   "kind": "movie",
+   "missing": [
+    "dateIT"
+   ],
+   "officialDates": [],
+   "poster": "/zgC1zo3lyujoEiIMnUrHltvPmZg.jpg",
+   "precision": "day",
+   "reason": "Data da TMDB, non confermata da una fonte ufficiale. Progetto pianificato",
+   "signals": [
+    "company",
+    "keyword"
+   ],
+   "sources": [
+    {
+     "name": "TMDB",
+     "official": false,
+     "url": "https://www.themoviedb.org/movie/1738010"
+    }
+   ],
+   "state": "upcoming",
+   "timelineId": null,
+   "title": "Ghost Rider",
+   "tmdb": {
+    "id": 1738010,
+    "type": "movie"
+   },
+   "updatedAt": "2026-11-21",
+   "warnings": [],
+   "window": null
+  },
+  {
+   "category": "film",
+   "confidence": "provisional",
+   "date": "2028-12-13",
+   "dateBasis": "TMDB",
+   "dateIT": null,
+   "dateTMDB": "2028-12-13",
+   "firstSeen": "2026-11-21",
+   "history": [],
+   "key": "tmdb:movie:1386618",
+   "kind": "movie",
+   "missing": [
+    "dateIT"
+   ],
+   "officialDates": [],
+   "poster": "/zJc9fYZxgq4yzI0Oru2e1Cf3a3V.jpg",
+   "precision": "day",
+   "reason": "Data da TMDB, non confermata da una fonte ufficiale. Progetto pianificato",
+   "signals": [
+    "company",
+    "keyword"
+   ],
+   "sources": [
+    {
+     "name": "TMDB",
+     "official": false,
+     "url": "https://www.themoviedb.org/movie/1386618"
+    }
+   ],
+   "state": "upcoming",
+   "timelineId": null,
+   "title": "Black Panther 3",
+   "tmdb": {
+    "id": 1386618,
+    "type": "movie"
+   },
+   "updatedAt": "2026-11-21",
+   "warnings": [],
+   "window": null
+  }
+ ],
+ "schema": 1
+}
